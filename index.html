@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a1117">
+<meta name="description" content="Tanusnigdha Biswas — data science and analytics portfolio covering Python, SQL, statistical modeling, machine learning, BI, and emerging GenAI and agentic AI learning areas.">
+<title>Tanusnigdha Biswas — Data Science & Analytics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+ --bg:#f6f4ee;--paper:#fffefa;--panel:#ffffff;--panel2:#edf2ee;
+ --text:#182722;--muted:#68766f;--line:#dce2dc;--accent:#16766b;
+ --accent-dark:#10564f;--warm:#c47755;--max:1160px;
+ --shadow:0 18px 50px rgba(31,55,46,.07)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;background:linear-gradient(180deg,#faf9f4 0%,var(--bg) 52%,#f2f1e9 100%);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+.mono{font-family:"DM Mono",monospace;letter-spacing:.09em;text-transform:uppercase;font-size:.68rem;color:var(--accent);font-weight:500}
+.nav{position:sticky;top:0;z-index:10;background:rgba(250,249,244,.9);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between}
+.brand{font:800 1.12rem Manrope,sans-serif;letter-spacing:-.06em;color:var(--text)}
+.brand span{color:var(--accent)}
+.navlinks{display:flex;gap:23px;align-items:center;color:#52625a;font-size:.84rem}
+.navlinks a{transition:color .2s}.navlinks a:hover{color:var(--accent)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:999px;background:var(--accent);color:white;font-weight:700;font-size:.86rem;border:1px solid var(--accent);transition:transform .2s,background .2s,box-shadow .2s}
+.nav-cta:hover,.btn:hover{transform:translateY(-2px);background:var(--accent-dark);box-shadow:0 9px 22px rgba(22,118,107,.18)}
+.btn.secondary{background:transparent;color:var(--text);border-color:#aebbb2}.btn.secondary:hover{background:#e9efea;box-shadow:none}
+.menu{display:none;background:none;border:0;color:var(--text);font-size:1.5rem}
+.hero{position:relative;padding:104px 0 96px;display:grid;grid-template-columns:1.2fr .8fr;gap:76px;align-items:center;min-height:620px}
+.hero:before{content:"";position:absolute;z-index:-1;left:-8vw;top:50px;width:290px;height:290px;border:1px solid rgba(22,118,107,.12);border-radius:50%;box-shadow:0 0 0 35px rgba(22,118,107,.025),0 0 0 72px rgba(22,118,107,.02)}
+.eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:25px}
+.dot{width:8px;height:8px;background:var(--accent);border-radius:50%;box-shadow:0 0 0 5px rgba(22,118,107,.12)}
+h1,h2,h3,p{margin-top:0}
+h1{font:400 clamp(3.5rem,7.2vw,6.4rem)/.98 "DM Serif Display",Georgia,serif;letter-spacing:-.045em;margin-bottom:25px;max-width:760px}
+h1 em{font-style:italic;color:var(--accent)}
+.lead{font-size:1.1rem;color:#53635b;max-width:690px;line-height:1.85}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 28px}
+.quick{display:flex;gap:22px;flex-wrap:wrap;color:#6d7a73;font-size:.84rem}.quick a:hover{color:var(--accent)}
+.hero-card{position:relative;padding:29px;border:1px solid #234d45;border-radius:8px 28px 8px 28px;background:linear-gradient(145deg,#1c4941,#12362f);color:#f6f7f1;box-shadow:0 28px 65px rgba(20,61,52,.18);overflow:hidden}
+.hero-card:before{content:"";position:absolute;width:250px;height:250px;right:-130px;top:-125px;border-radius:50%;border:1px solid rgba(214,235,222,.22);box-shadow:0 0 0 28px rgba(214,235,222,.035),0 0 0 58px rgba(214,235,222,.025)}
+.card-top{position:relative;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(255,255,255,.18);padding-bottom:19px;margin-bottom:20px}
+.hero-card .mono{color:#a9d4c3}.hero-card h2{color:#fff}
+.profile-photo{display:block;width:116px;height:132px;flex:0 0 116px;object-fit:cover;object-position:center 30%;border-radius:14px;border:3px solid rgba(226,242,231,.82);box-shadow:0 10px 26px rgba(0,0,0,.2);background:#d7e9dc}
+.card-top>div:first-child{min-width:0}
+.profile-subtitle{color:#c6d8d3;font-size:.88rem;margin-top:2px}
+@media(max-width:420px){.profile-photo{width:92px;height:108px;flex-basis:92px}}
+.stat{display:flex;justify-content:space-between;gap:15px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:.87rem}
+.stat span:first-child{color:#b4c9bf}.stat strong{font-weight:600;text-align:right;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:19px}
+.chip{font:.68rem "DM Mono",monospace;padding:7px 10px;border:1px solid #d4ddd5;border-radius:999px;color:#53625a;background:#f7f8f4}
+.hero-card .chip{border-color:rgba(226,242,231,.28);color:#e1eee5;background:rgba(255,255,255,.07)}
+.section{padding:86px 0;border-top:1px solid var(--line)}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-bottom:34px}
+.section h2{font:700 clamp(2.1rem,4vw,3.25rem)/1.08 Manrope,sans-serif;letter-spacing:-.065em;margin:10px 0 0;color:var(--text)}
+.section-intro{max-width:510px;color:var(--muted);margin:0;font-size:.96rem}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.about-copy{font-size:1.04rem;color:#4f6057;line-height:1.9}
+.focus-list{display:grid;gap:12px}
+.focus{padding:18px 20px;background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:5px;box-shadow:0 7px 20px rgba(31,55,46,.035)}
+.focus strong{display:block;margin-bottom:4px}.focus span{color:var(--muted);font-size:.9rem}
+.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.skill{padding:23px;background:var(--paper);border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 24px rgba(31,55,46,.035);transition:transform .2s,border-color .2s}
+.skill:hover{transform:translateY(-3px);border-color:#9bbdb0}
+.skill h3{font:700 1rem Manrope;margin-bottom:12px;letter-spacing:-.02em}.skill p{color:#68766f;font-size:.9rem;margin:0;line-height:1.75}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}
+.project{position:relative;padding:26px 27px 24px;background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:7px;display:flex;flex-direction:column;min-height:340px;transition:transform .22s,box-shadow .22s,border-color .22s}
+.project:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#a8c3b7}
+.project-top{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:22px}
+.project-no{font:.7rem "DM Mono";color:var(--warm);letter-spacing:.06em}
+.project h3{font:700 1.28rem/1.3 Manrope;letter-spacing:-.04em;margin-bottom:12px;color:#1c3029}
+.project p{color:#65736c;font-size:.92rem;line-height:1.75}
+.project-points{padding-left:18px;margin:0 0 13px;color:#65736c;font-size:.86rem;line-height:1.7}.project-points li{margin:0 0 7px}
+.project .chips{margin-top:auto;padding-top:17px}
+.metric{color:var(--accent-dark);font:500 .74rem "DM Mono";margin:0 0 12px;letter-spacing:.015em}
+.timeline{display:grid;gap:13px}
+.timeline-item{display:grid;grid-template-columns:205px 1fr;gap:30px;padding:24px 26px;background:var(--paper);border:1px solid var(--line);border-radius:7px}
+.time{color:var(--accent);font:.72rem "DM Mono";text-transform:uppercase;letter-spacing:.04em;padding-top:4px}
+.timeline h3{font:700 1.08rem Manrope;margin:0 0 5px;color:#21342c}.org{color:#9a654b;font-size:.88rem;margin-bottom:11px}
+.timeline p,.timeline li{color:#65736c;font-size:.9rem}.timeline ul{padding-left:18px;margin:0}
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.edu-card{padding:24px;background:var(--paper);border:1px solid var(--line);border-radius:7px;box-shadow:0 8px 24px rgba(31,55,46,.03)}
+.edu-card h3{font:700 1.08rem Manrope;margin:8px 0 7px}.edu-card p{color:var(--muted);margin:0;font-size:.92rem}
+#education> .wrap > div[style]{background:#fffefa!important;border-color:var(--line)!important;border-radius:7px!important}
+.contact{position:relative;overflow:hidden;padding:45px 48px;background:#183f37;border:1px solid #183f37;border-radius:8px 30px 8px 30px;display:flex;align-items:center;justify-content:space-between;gap:35px;color:#f7f7ef}
+.contact:after{content:"";position:absolute;right:25%;top:-190px;width:330px;height:330px;border:1px solid rgba(255,255,255,.14);border-radius:50%;box-shadow:0 0 0 35px rgba(255,255,255,.025),0 0 0 75px rgba(255,255,255,.02);pointer-events:none}
+.contact .mono{color:#a9d4c3}.contact h2{font:400 clamp(2.4rem,4.3vw,3.6rem)/1.02 "DM Serif Display",Georgia,serif;letter-spacing:-.035em;margin:10px 0 15px;color:#fff}
+.contact p{color:#d1dfd7;max-width:550px;margin:0}.contact-links{position:relative;z-index:1;display:flex;flex-direction:column;gap:12px;min-width:245px}
+.contact-links a{color:#bfe1d0;font-size:.9rem;overflow-wrap:anywhere}.contact-links a:hover{color:#fff;text-decoration:underline}
+.footer{padding:29px 0;color:#78847d;font-size:.79rem}.footer-inner{display:flex;justify-content:space-between;gap:20px}.footer a{color:var(--accent)}
+.reveal{opacity:0;transform:translateY(15px);transition:opacity .6s ease,transform .6s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:940px){.navlinks{gap:14px;font-size:.8rem}.hero{gap:42px}.skill-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:35px;padding:75px 0}.hero-card{max-width:590px}.section{padding:68px 0}.contact{align-items:flex-start;flex-direction:column}.contact-links{flex-direction:row;flex-wrap:wrap}}
+@media(max-width:620px){.wrap{width:min(100% - 32px,var(--max))}.nav-inner{height:66px}.menu{display:block}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;padding:18px 22px 22px;background:#faf9f4;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:16px}.navlinks.open{display:flex}.nav-cta{display:none}h1{font-size:3.5rem}.hero{min-height:auto;padding:64px 0}.section-head{display:block}.section-intro{margin-top:13px}.about-grid,.project-grid,.edu{grid-template-columns:1fr}.skill-grid{grid-template-columns:1fr}.timeline-item{grid-template-columns:1fr;gap:8px;padding:20px}.contact{padding:30px 25px}.contact-links{flex-direction:column}.footer-inner{flex-direction:column}.project{min-height:0}.hero:before{left:-100px;width:220px;height:220px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+
+
+/* HERO PORTRAIT — the former Professional Snapshot information card has been removed. */
+.hero-portrait-wrap{display:flex;align-items:center;justify-content:center;min-width:0}
+.hero-portrait{display:block;width:min(100%,390px);aspect-ratio:4/5;object-fit:cover;object-position:center 28%;border:1px solid #36545c;border-radius:22px;box-shadow:0 28px 70px rgba(0,0,0,.34);background:#b8dce2}
+@media(max-width:760px){.hero-portrait-wrap{justify-content:flex-start}.hero-portrait{width:min(78%,340px)}}
+@media(max-width:420px){.hero-portrait{width:100%;max-width:320px}}
+
+/* DARK THEME — edit this block to adjust the overall palette. */
+:root{
+ --bg:#0a1117;
+ --paper:#111c24;
+ --panel:#101b23;
+ --panel2:#172630;
+ --text:#edf4f3;
+ --muted:#a4b5b8;
+ --line:#293b43;
+ --accent:#70d2c7;
+ --accent-dark:#3aa99d;
+ --warm:#d7a07b;
+ --shadow:0 20px 55px rgba(0,0,0,.28)
+}
+body{
+ background:
+  radial-gradient(ellipse at 83% 3%,rgba(69,171,163,.13),transparent 29%),
+  radial-gradient(ellipse at 7% 38%,rgba(58,118,151,.11),transparent 30%),
+  linear-gradient(180deg,#0a1117 0%,#0d171e 52%,#0a1218 100%);
+ color:var(--text)
+}
+.nav{background:rgba(9,16,22,.88);border-bottom-color:var(--line)}
+.brand{color:var(--text)}
+.navlinks{color:#bdcbcd}
+.navlinks a:hover,.quick a:hover{color:var(--accent)}
+.nav-cta,.btn{background:var(--accent);border-color:var(--accent);color:#08201f}
+.nav-cta:hover,.btn:hover{background:#8be0d6;border-color:#8be0d6;box-shadow:0 9px 24px rgba(78,190,178,.18)}
+.btn.secondary{background:transparent;color:var(--text);border-color:#52676d}
+.btn.secondary:hover{background:#1b2b32;border-color:#78989a}
+.menu{color:var(--text)}
+.hero:before{border-color:rgba(112,210,199,.18);box-shadow:0 0 0 35px rgba(112,210,199,.035),0 0 0 72px rgba(112,210,199,.025)}
+.mono{color:var(--accent)}
+.dot{background:var(--accent);box-shadow:0 0 0 5px rgba(112,210,199,.14)}
+h1 em{color:var(--accent)}
+.lead{color:#bdccce}
+.quick{color:#9dafb2}
+.hero-card{background:linear-gradient(145deg,#173d40,#102a31);border-color:#31565a;box-shadow:0 28px 65px rgba(0,0,0,.32)}
+.hero-card .mono{color:#a5e4d9}
+.hero-card h2{color:#f5fbf9}
+.profile-photo{border-color:rgba(218,244,239,.8);background:#bfdde0}
+.stat{border-bottom-color:rgba(230,248,244,.14)}
+.stat span:first-child{color:#b6ccca}
+.stat strong{color:#f2f8f6}
+.hero-card .chip{border-color:rgba(226,247,241,.25);color:#d9efea;background:rgba(255,255,255,.06)}
+.section{border-top-color:var(--line)}
+.section h2{color:var(--text)}
+.section-intro,.about-copy{color:#afc0c2}
+.focus{background:#111e26;border-color:#2b3d45;border-left-color:var(--accent);box-shadow:0 7px 22px rgba(0,0,0,.16)}
+.focus strong{color:#edf5f3}
+.focus span{color:#a6b8ba}
+.skill{background:#111d25;border-color:#2a3c44;box-shadow:0 8px 24px rgba(0,0,0,.16)}
+.skill:hover{border-color:#477b79}
+.skill h3{color:#edf4f3}
+.skill p{color:#adbec0}
+.project{background:linear-gradient(145deg,#14232c,#101b23);border-color:#2b3e46;border-top-color:var(--accent)}
+.project:hover{box-shadow:var(--shadow);border-color:#4c7778}
+.project h3{color:#f0f6f4}
+.project p,.project-points{color:#b0c0c1}
+.project-no{color:var(--warm)}
+.metric{color:#83ddd0}
+.chip{border-color:#394d54;color:#d0dddd;background:#17262e}
+.timeline-item{background:#111d25;border-color:#2b3d45}
+.time{color:var(--accent)}
+.timeline h3{color:#f0f6f4}
+.org{color:#e1ae8b}
+.timeline p,.timeline li{color:#afc0c1}
+.edu-card{background:#111d25;border-color:#2b3d45;box-shadow:0 8px 24px rgba(0,0,0,.16)}
+.edu-card h3{color:#f0f6f4}
+.edu-card p{color:#afc0c1}
+#education> .wrap > div[style]{background:#111d25!important;border-color:#2b3d45!important;border-radius:7px!important}
+.contact{background:linear-gradient(130deg,#143b3c,#102a33);border-color:#31565a;color:#f3f8f6}
+.contact:after{border-color:rgba(220,246,238,.15);box-shadow:0 0 0 35px rgba(220,246,238,.025),0 0 0 75px rgba(220,246,238,.02)}
+.contact .mono{color:#a5e4d9}
+.contact h2{color:#fff}
+.contact p{color:#c3d6d4}
+.contact-links a{color:#a8e5d8}
+.contact-links a:hover{color:#fff}
+.footer{color:#91a3a7}
+.footer a{color:var(--accent)}
+@media(max-width:620px){.navlinks{background:#0c161d;border-bottom-color:var(--line)}}
+
+
+/* SKILLS HIERARCHY + EMERGING AI FOCUS */
+.skill .skill-kicker{font:500 .66rem "DM Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:9px}
+.skill .skill-status{display:inline-flex;align-items:center;gap:6px;border:1px solid #477b79;border-radius:999px;padding:5px 9px;color:#a8e5d8;font:500 .64rem "DM Mono",monospace;text-transform:uppercase;letter-spacing:.05em;margin:0 0 12px}
+.ai-focus{margin-top:30px;padding:27px;border:1px solid #31565a;border-radius:12px;background:linear-gradient(140deg,rgba(23,61,64,.72),rgba(16,29,37,.88));}
+.ai-focus-header{max-width:780px;margin-bottom:20px}
+.ai-focus-header h3{font:700 clamp(1.3rem,2.5vw,1.8rem) Manrope,sans-serif;letter-spacing:-.04em;color:var(--text);margin:8px 0}
+.ai-focus-header p{color:#b6c8c8;margin:0;font-size:.92rem}
+.ai-focus-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ai-focus-card{padding:20px;border:1px solid #344d53;border-radius:9px;background:rgba(8,18,24,.55)}
+.ai-focus-card h4{font:700 1rem Manrope;color:#f0f6f4;margin:0 0 9px}
+.ai-focus-card p{color:#b0c1c2;font-size:.88rem;line-height:1.72;margin:0 0 12px}
+.ai-focus-card .chips{margin-top:10px}
+.ai-focus-note{margin:17px 0 0;color:#a8babc;font-size:.78rem;line-height:1.65}
+@media(max-width:620px){.ai-focus{padding:20px}.ai-focus-grid{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body>
+<!--
+PORTFOLIO EDITING GUIDE
+This is the main file to update: index.html
+Search for the EDIT CONTENT comments before changing personal text, links, experience, projects or education.
+The design is controlled by the CSS in the <style> block. Personal details and career content are separate from the design.
+-->
+<header class="nav"><div class="wrap nav-inner">
+<a class="brand" href="#home">TB<span>.</span></a>
+<button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="navlinks" aria-label="Main navigation">
+<a href="#about">About</a><a href="#strengths">Strengths</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#activities">Beyond work</a><a href="#education">Education</a><a href="#contact">Contact</a>
+</nav>
+<a class="nav-cta" href="mailto:tanusnigdhabiswas@gmail.com">Let's connect ↗</a>
+</div></header>
+<!-- EDIT CONTENT: HERO — update headline and short professional introduction here. -->
+<main id="home">
+<section class="wrap hero">
+<div>
+<div class="eyebrow mono"><span class="dot"></span> DATA SCIENCE · MACHINE LEARNING · GENAI & AGENTIC AI</div>
+<h1>Connecting analysis<br>to <em>impact.</em></h1>
+<p class="lead">I'm Tanusnigdha Biswas, an analytical professional transitioning to data science and analytics. My experience spans scientific research, performance analysis, KPI reporting, education and team leadership. With an M.Sc. in Physics and hands-on projects in Python, SQL, statistical modeling and machine learning, I bring a rigorous, evidence-first approach to turning complex questions and raw data into useful decisions. I am also developing my knowledge of GenAI, retrieval-augmented generation and agentic AI workflows.</p>
+<div class="hero-actions"><a class="btn" href="#projects">Explore my work <span>↗</span></a><a class="btn secondary" href="mailto:tanusnigdhabiswas@gmail.com">Get in touch</a></div>
+<div class="quick"><a href="mailto:tanusnigdhabiswas@gmail.com">✉ tanusnigdhabiswas@gmail.com</a><a href="tel:+919674421056">☎ +91 96744 21056</a></div>
+</div>
+<div class="hero-portrait-wrap">
+  <img class="hero-portrait" src="profile-photo.webp" alt="Portrait of Tanusnigdha Biswas" loading="eager" fetchpriority="high">
+</div>
+</section>
+
+<!-- EDIT CONTENT: ABOUT — update career-transition story and professional summary here. -->
+<section class="section" id="about"><div class="wrap">
+<div class="section-head"><div><div class="mono">01 / THE THINKING</div><h2>About me</h2></div><p class="section-intro">A working professional bringing transferable experience and quantitative depth into a data-focused career.</p></div>
+<div class="about-grid">
+<p class="about-copy">My experience brings together scientific research, education, content design, team leadership and performance-focused work. At the Raman Research Institute, I analysed experimental data in Cold Atom Physics to identify patterns and support scientific conclusions. In education and team-leadership roles, I have used student and cohort performance data, reporting frameworks and KPI tracking to surface gaps and guide improvement.<br><br>I am now applying that professional experience and my M.Sc. foundation in Physics to data science and analytics. I approach problems by clarifying the question, selecting a suitable analytical method, checking the evidence and communicating the implications. I am interested in data science, data analytics and business intelligence roles where I can contribute quantitative reasoning, practical analysis and clear communication.</p>
+<div class="focus-list">
+<div class="focus"><strong>Model with intention</strong><span>Translate a question into a measurable problem and choose methods that fit.</span></div>
+<div class="focus"><strong>Validate rigorously</strong><span>Use held-out testing, cross-validation and statistical tests to challenge results.</span></div>
+<div class="focus"><strong>Communicate impact</strong><span>Turn analysis into understandable findings, dashboards and recommendations.</span></div>
+</div></div></div></section>
+
+<!-- EDIT CONTENT: PROFESSIONAL STRENGTHS — edit these transferable-skills cards as your experience grows. -->
+<section class="section" id="strengths"><div class="wrap">
+<div class="section-head"><div><div class="mono">02 / PROFESSIONAL VALUE</div><h2>What I bring</h2></div><p class="section-intro">A combination of analytical capability, practical workplace experience and the ability to make findings useful to others.</p></div>
+<div class="skill-grid">
+<div class="skill"><h3>Analytical problem-solving</h3><p>Break ambiguous questions into structured problems, examine evidence and use quantitative reasoning to reach defensible conclusions.</p></div>
+<div class="skill"><h3>Performance & KPI analysis</h3><p>Build reporting frameworks, track indicators and use cohort- and individual-level analysis to identify performance gaps and opportunities.</p></div>
+<div class="skill"><h3>Communication & data storytelling</h3><p>Translate detailed analysis into clear explanations, actionable recommendations and visual reporting for different audiences.</p></div>
+<div class="skill"><h3>Leadership & collaboration</h3><p>Bring experience leading a small team, coordinating work and supporting continuous improvement in professional settings.</p></div>
+<div class="skill"><h3>Learning agility</h3><p>Connect a strong physics and mathematics foundation with continuous, hands-on development in Python, SQL and machine learning.</p></div>
+<div class="skill"><h3>Evidence-led execution</h3><p>Value reproducible workflows, careful validation, transparent assumptions and conclusions that can be checked.</p></div>
+</div></div></section>
+
+<!-- EDIT CONTENT: SKILLS — keep demonstrated skills separate from learning areas; update as you build projects. -->
+<section class="section" id="skills"><div class="wrap">
+<div class="section-head"><div><div class="mono">03 / TECHNICAL TOOLKIT</div><h2>Data science skills</h2></div><p class="section-intro">Core capabilities grounded in my academic background, professional work and completed projects—plus a clearly marked learning focus in modern AI applications.</p></div>
+<div class="skill-grid">
+<div class="skill"><div class="skill-kicker">Model development</div><h3>Machine Learning</h3><p>Regression, classification, predictive modeling, feature engineering, feature selection, Scikit-learn, model evaluation, held-out testing, cross-validation and AUC.</p></div>
+<div class="skill"><div class="skill-kicker">Quantitative reasoning</div><h3>Statistics & Inference</h3><p>Probability, hypothesis testing, ANOVA, A/B testing, maximum likelihood estimation, EM algorithm, Bayesian estimation and Hidden Markov Models.</p></div>
+<div class="skill"><div class="skill-kicker">Programming & analysis</div><h3>Python Ecosystem</h3><p>Python, Pandas, NumPy, SciPy, Scikit-learn, Matplotlib, Seaborn and Jupyter Notebook for data preparation, analysis, modeling and visualization.</p></div>
+<div class="skill"><div class="skill-kicker">Data access & transformation</div><h3>SQL & Databases</h3><p>PostgreSQL, MySQL and SQL Server; joins, CTEs, window functions, transaction-level data cleaning, reconciliation and validation.</p></div>
+<div class="skill"><div class="skill-kicker">Decision support</div><h3>BI & Data Storytelling</h3><p>Tableau, Power BI, Advanced Excel, Power Query, pivot tables, KPI reporting, interactive dashboards and communicating analytical findings.</p></div>
+<div class="skill"><div class="skill-kicker">Scientific foundation</div><h3>Mathematics & Optimization</h3><p>Probability, linear algebra, calculus, mathematical modeling, numerical methods and numerical optimization, grounded in M.Sc. Physics.</p></div>
+</div>
+<div class="ai-focus">
+<div class="ai-focus-header"><div class="mono">EMERGING FOCUS / GENAI & AGENTIC AI</div><h3>Building toward modern AI applications</h3><p>These are the next areas I am developing alongside my established data science foundation. They are presented as a learning focus—not as completed production experience.</p></div>
+<div class="ai-focus-grid">
+<article class="ai-focus-card"><span class="skill-status">Learning focus</span><h4>Generative AI & LLM Applications</h4><p>Understanding how to build useful, grounded applications around large language models, with attention to retrieval quality, evaluation and responsible outputs.</p><div class="chips"><span class="chip">LLM fundamentals</span><span class="chip">Prompt design</span><span class="chip">Embeddings</span><span class="chip">Semantic search</span><span class="chip">RAG</span><span class="chip">Vector databases</span><span class="chip">LLM evaluation</span><span class="chip">Grounding & guardrails</span></div></article>
+<article class="ai-focus-card"><span class="skill-status">Learning focus</span><h4>Agentic AI & Workflow Automation</h4><p>Exploring how AI systems can plan and complete multi-step tasks using tools, structured workflows and appropriate human oversight.</p><div class="chips"><span class="chip">AI agents</span><span class="chip">Tool / function calling</span><span class="chip">Task decomposition</span><span class="chip">Workflow orchestration</span><span class="chip">State & memory</span><span class="chip">Human-in-the-loop</span><span class="chip">Tracing & evaluation</span><span class="chip">Reliability & safeguards</span></div></article>
+</div>
+<p class="ai-focus-note">Portfolio update path: as I complete hands-on work, I will add the frameworks, APIs, repositories and measurable outcomes I can confidently demonstrate in an interview.</p>
+</div>
+</div></section>
+
+<!-- EDIT CONTENT: PROJECTS — duplicate a project article to add another project; update tools and outcomes. -->
+<section class="section" id="projects"><div class="wrap">
+<div class="section-head"><div><div class="mono">04 / SELECTED WORK</div><h2>Projects</h2></div><p class="section-intro">Applied projects demonstrating problem framing, model development, statistical validation and insight communication.</p></div>
+<div class="project-grid">
+<article class="project"><div class="project-top"><span class="project-no">PROJECT / 01</span><span class="mono">MARKETING ANALYTICS</span></div><h3>Ad Platform ROAS Analysis</h3><p>Compared return on ad spend across approximately 1,800 campaigns spanning three advertising platforms and five industries. TikTok Ads returned $9.54 per dollar spent, compared with $6.92 for Meta Ads and $4.11 for Google Ads.</p><ul class="project-points"><li>Used one-way ANOVA to test ROAS by platform; the difference was statistically significant (F = 107.65, p &lt; 0.001).</li><li>Found platform choice explained substantially more variation than industry: ROAS ranged from 4.11–9.54 across platforms (132% spread), compared with 6.03–6.83 across industries (13% spread).</li><li>Published an interactive Tableau Public dashboard to communicate the comparison.</li></ul><div class="metric">TikTok: $9.54 · Meta: $6.92 · Google: $4.11 per $1 spent</div><div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">SciPy</span><span class="chip">Seaborn</span><span class="chip">Tableau</span><span class="chip">https://github.com/tanusnigdhabiswas/ad-campaign-performance</span></div></article>
+<article class="project"><div class="project-top"><span class="project-no">PROJECT / 02</span><span class="mono">CUSTOMER ANALYTICS</span></div><h3>Customer Segmentation using RFM Analysis</h3><p>Processed approximately 1.07 million UCI Online Retail II transactions into a clean base of 4,314 customers, applying documented rules to remove duplicates, cancelled orders and negative-value rows.</p><ul class="project-points"><li>Built matching Python and PostgreSQL pipelines so key figures could be independently reconciled.</li><li>Identified 926 Champions (21% of customers), contributing 65% of £8.8M revenue.</li><li>Quantified 1,348 At Risk and Lost customers, representing £479K in spend, as a re-engagement opportunity.</li></ul><div class="metric">1.07M transactions · 4,314 customers · 65% of revenue from Champions</div><div class="chips"><span class="chip">Python</span><span class="chip">PostgreSQL</span><span class="chip">Tableau</span><span class="chip">GitHub</span><span class="chip">RFM</span></div></article>
+<article class="project"><div class="project-top"><span class="project-no">PROJECT / 03</span><span class="mono">OPERATIONS ANALYTICS</span></div><h3>Hospital Appointment No-Show Reporting Pack</h3><p>Built a refreshable Excel reporting workbook using Power Query to clean and load three months of hospital appointment data covering 110,323 appointments. Pivot tables and slicers feed a one-page KPI summary.</p><ul class="project-points"><li>Added a reconciliation check to flag mismatches between source data and summary totals; testing exposed a broken pivot reference and a silently nulled column.</li><li>Reduced the monthly reporting cycle from 54 minutes to 15 seconds.</li><li>Found no-show rates of 33.0% for appointments booked over 30 days ahead versus 4.7% for same-day bookings; analysis showed the apparent SMS-reminder effect was explained by booking lead time (Simpson's Paradox).</li><li>Published the findings in an interactive Tableau Public dashboard.</li></ul><div class="metric">110,323 appointments · 54 min → 15 sec reporting cycle</div><div class="chips"><span class="chip">Advanced Excel</span><span class="chip">Power Query</span><span class="chip">Pivot Tables</span><span class="chip">Tableau</span><span class="chip">GitHub</span></div></article>
+<article class="project"><div class="project-top"><span class="project-no">PROJECT / 04</span><span class="mono">LATENT MODELING</span></div><h3>Latent Variable Modeling with Item Response Theory</h3><p>Built a 2PL latent-variable model from scratch, estimating parameters by marginal maximum likelihood with the EM algorithm and Gauss–Hermite quadrature to avoid joint-MLE bias.</p><ul class="project-points"><li>Recovered simulated parameters with correlations of approximately 0.98–0.99.</li><li>Correctly identified all three planted low-quality items.</li></ul><div class="metric">Parameter recovery: r ≈ 0.98–0.99 · 3/3 items flagged</div><div class="chips"><span class="chip">Python</span><span class="chip">NumPy</span><span class="chip">SciPy</span><span class="chip">EM</span><span class="chip">MML</span></div></article>
+<article class="project"><div class="project-top"><span class="project-no">PROJECT / 05</span><span class="mono">SEQUENTIAL ML</span></div><h3>Hidden Markov Model for Sequential Prediction</h3><p>Implemented a four-parameter Hidden Markov Model and its forward algorithm from first principles, fitting the model with bounded maximum likelihood and multiple restarts.</p><ul class="project-points"><li>Recovered all model parameters to within approximately 0.03.</li><li>Evaluated next-step prediction on held-out data.</li></ul><div class="metric">~0.77 accuracy · ~0.78 held-out AUC</div><div class="chips"><span class="chip">Python</span><span class="chip">NumPy</span><span class="chip">SciPy</span><span class="chip">HMM</span><span class="chip">MLE</span></div></article>
+</div></div></section>
+
+<!-- EDIT CONTENT: EXPERIENCE — add new roles above older roles and update dates/outcomes. -->
+<section class="section" id="experience"><div class="wrap">
+<div class="section-head"><div><div class="mono">05 / EXPERIENCE</div><h2>Where I've contributed</h2></div><p class="section-intro">Professional experience across data science, performance analysis, team leadership and education—bringing context and transferable skills to a data-focused role.</p></div>
+<div class="timeline">
+<article class="timeline-item"><div class="time">Dec 2026 — Present</div><div><h3>Data Science Intern</h3><div class="org">CodeAlpha · Remote</div><ul><li>Building Scikit-learn regression models for car price prediction and sales forecasting, including preprocessing, feature engineering and feature selection.</li><li>Analyzing unemployment-rate trends and COVID-19 impact, and training multi-class classifiers evaluated on held-out test data.</li></ul></div></article>
+<article class="timeline-item"><div class="time">Sep 2025 — Present</div><div><h3>Team Lead & Lead Designer</h3><div class="org">Contour Education · Freelance, Remote</div><ul><li>Build reporting frameworks and KPI tracking that turn raw performance data into data-informed decisions.</li><li>Lead a small team against shared performance goals.</li></ul></div></article>
+<article class="timeline-item"><div class="time">May 2025 — Aug 2025</div><div><h3>Senior Faculty & Lead Content Designer</h3><div class="org">Allen Career Institute</div><ul><li>Analyzed cohort- and individual-level performance data to identify gaps and guide improvements.</li></ul></div></article>
+<article class="timeline-item"><div class="time">Dec 2024 — May 2025</div><div><h3>Visiting Research Student</h3><div class="org">Raman Research Institute · Bengaluru</div><ul><li>Analyzed large-scale experimental data in Cold Atom Physics, identifying patterns and drawing scientific conclusions.</li><li>Proposed data-driven approaches to support research outcomes.</li></ul></div></article>
+<article class="timeline-item"><div class="time">May 2024 — Nov 2024</div><div><h3>Physics Educator</h3><div class="org">CB Classes</div><ul><li>Tracked student performance through Excel-based reporting, maintained records and monitored progress trends to flag at-risk students early.</li></ul></div></article>
+<article class="timeline-item"><div class="time">Sep 2023 — Nov 2024</div><div><h3>Independent Learning Analyst</h3><div class="org">Self-employed</div><ul><li>Mentored students, assessed learning performance, identified knowledge gaps and adapted teaching strategies based on individual progress.</li></ul></div></article>
+</div></div></section>
+
+<!-- EDIT CONTENT: ACTIVITIES — add new leadership, cultural, sports, awards and workshops here. -->
+<section class="section" id="activities"><div class="wrap">
+<div class="section-head"><div><div class="mono">06 / BEYOND WORK</div><h2>Leadership, arts, sport & continued learning</h2></div><p class="section-intro">Experiences beyond formal roles that reflect student leadership, creative practice, curiosity, sporting interests and a commitment to personal growth.</p></div>
+<div class="skill-grid">
+<div class="skill"><div class="mono">STUDENT LEADERSHIP</div><h3>Head, Music Society</h3><p>Served as Head of the Music Society during B.Sc. studies, taking on a student leadership role alongside academic commitments.</p></div>
+<div class="skill"><div class="mono">CULTURAL PARTICIPATION</div><h3>XADAM · Xaverian Academy of Dance and Music</h3><p>Member of XADAM at St. Xavier's College, participating in the college's dance and music society community.</p></div>
+<div class="skill"><div class="mono">CLASSICAL ARTS</div><h3>Bharatanatyam & Rabindra Sangeet</h3><p>Trained in Bharatanatyam and Rabindra Sangeet, reflecting sustained engagement with classical dance and music.</p></div>
+<div class="skill"><div class="mono">ACADEMIC RECOGNITION</div><h3>IMMO Olympiad · Bronze Medal</h3><p>Bronze medalist in the IMMO Olympiad in Class VIII.</p></div>
+<div class="skill"><div class="mono">SPORTS CERTIFICATE</div><h3>Swimming Certificate</h3><p>Holds a swimming certificate, reflecting commitment to learning and developing skills beyond academics.</p></div>
+<div class="skill"><div class="mono">SPORTS & WELLBEING</div><h3>Badminton & Fitness Enthusiast</h3><p>Enjoys playing badminton and staying active through fitness, bringing consistency, focus and a balanced approach to personal development.</p></div>
+<div class="skill"><div class="mono">TECHNICAL LEARNING</div><h3>Google Machine Learning Workshop</h3><p>Participated in a Google Machine Learning workshop during B.Sc. studies, gaining early exposure to machine learning concepts.</p></div>
+</div></div></section>
+
+<!-- EDIT CONTENT: EDUCATION — add certifications and relevant coursework here as needed. -->
+<section class="section" id="education"><div class="wrap">
+<div class="section-head"><div><div class="mono">07 / FOUNDATIONS</div><h2>Education & credentials</h2></div><p class="section-intro">Formal study in physics, complemented by professional learning in analytics and data.</p></div>
+<div class="edu">
+<div class="edu-card"><div class="mono">POSTGRADUATE</div><h3>M.Sc. Physics · Grade A</h3><p>St. Xavier's College (CU)</p></div>
+<div class="edu-card"><div class="mono">UNDERGRADUATE</div><h3>B.Sc. Physics · First Class</h3><p>University of Calcutta</p></div>
+<div class="edu-card"><div class="mono">CERTIFICATION</div><h3>Google Data Analytics Professional Certificate</h3><p>Professional certificate</p></div>
+<div class="edu-card"><div class="mono">CERTIFICATION</div><h3>IBM Data Analyst Professional Certificate</h3><p>Professional certificate</p></div>
+</div>
+<div style="margin-top:18px;padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:12px">
+<div class="mono">LANGUAGES</div><div class="chips"><span class="chip">English</span><span class="chip">Bengali</span><span class="chip">Hindi</span><span class="chip">French · Beginner</span></div>
+</div>
+</div></section>
+
+<!-- EDIT CONTENT: CONTACT — replace the LinkedIn and GitHub placeholder links with your real profile URLs. -->
+<section class="section" id="contact"><div class="wrap">
+<div class="contact"><div><div class="mono">08 / LET'S TALK</div><h2>Have a problem<br>worth solving?</h2><p>I'm open to internship and entry-level opportunities in data science, data analytics and business analytics, where I can apply my analytical ability, statistical foundation and professional experience to practical problems.</p></div><!-- Add your LinkedIn and GitHub anchor links here once you have their profile URLs. -->
+<div class="contact-links"><a href="mailto:tanusnigdhabiswas@gmail.com">✉ tanusnigdhabiswas@gmail.com ↗</a><a href="tel:+919674421056">☎ +91 96744 21056</a></div></div>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><span>© <span id="year"></span> Tanusnigdha Biswas</span><span>Built with curiosity, statistics & a little bit of Python.</span><a href="#home">Back to top ↑</a></div></footer>
+<script>
+const menu=document.querySelector('.menu'), nav=document.querySelector('.navlinks');
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰'});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}));
+document.getElementById('year').textContent=new Date().getFullYear();
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal,.project,.skill,.timeline-item,.edu-card,.focus').forEach(el=>{el.classList.add('reveal');observer.observe(el)});
+</script>
+</body></html>
