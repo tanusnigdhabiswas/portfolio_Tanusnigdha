@@ -16,7 +16,7 @@ You can also use a normal repository name such as `portfolio`; the site address 
 
 ## 2. Upload the website files
 
-1. Extract `tanusnigdha_portfolio_ai_ready.zip` on your computer.
+1. Extract the latest dark portfolio ZIP you downloaded from this chat.
 2. Open the extracted folder. You should see `index.html`, `profile-photo.webp`, `README.md`, `GITHUB_PAGES_GUIDE.md` and `UPDATE_GUIDE.md`.
 3. Open your new GitHub repository in the browser.
 4. Choose **Add file → Upload files**.
